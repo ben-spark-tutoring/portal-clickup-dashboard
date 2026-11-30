@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:44:25.267Z",
+  "generated_at": "2026-11-30T08:59:19.548Z",
   "tasks": [
     {
       "id": "wdy2xh3v9j",
@@ -694,14 +694,14 @@
     {
       "id": "wdy2xh07eh",
       "name": "Tutor Pay (Including Invoice Task)",
-      "status": "to do",
+      "status": "in progress",
       "version": "v1",
       "project": "Finance",
       "time_estimate_hours": 15.333333333333334,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1795741200000,
-      "date_updated": 1795798559147,
+      "date_updated": 1796027541092,
       "assignees": [
         "Davut Bayık"
       ]
@@ -926,14 +926,14 @@
     {
       "id": "wdy2xguec3",
       "name": "Ability to buy ad-hoc Sessions/Credits",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Finance",
       "time_estimate_hours": 20,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1795654800000,
-      "date_updated": 1795597353646,
+      "date_updated": 1796027529004,
       "assignees": [
         "Davut Bayık"
       ]
