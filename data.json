@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-01T13:29:13.744Z",
+  "generated_at": "2026-12-01T13:44:38.206Z",
   "tasks": [
+    {
+      "id": "wdy2xh3yb0",
+      "name": "Book a Session – Pick a Time",
+      "status": "testing live",
+      "version": "v1",
+      "project": "Ops Updates",
+      "time_estimate_hours": null,
+      "has_subtasks": false,
+      "progress_pct": 100,
+      "due_date": null,
+      "date_updated": 1796131799269,
+      "assignees": [
+        "Okkert"
+      ]
+    },
     {
       "id": "wdy2xh3v9j",
       "name": "When collapsing the left hand menu on a browser the text overspills",
@@ -132,6 +147,21 @@
       "date_updated": 1795699748387,
       "assignees": [
         "Okkert"
+      ]
+    },
+    {
+      "id": "wdy2xh3e4y",
+      "name": "Tutor Availability ",
+      "status": "testing live",
+      "version": "v1",
+      "project": "Ops Updates",
+      "time_estimate_hours": null,
+      "has_subtasks": false,
+      "progress_pct": 100,
+      "due_date": null,
+      "date_updated": 1796131794531,
+      "assignees": [
+        "Bea Shakjiri"
       ]
     },
     {
@@ -1321,7 +1351,7 @@
       "has_subtasks": true,
       "progress_pct": 61.904761904761905,
       "due_date": 1796263200000,
-      "date_updated": 1796120934302,
+      "date_updated": 1796131285925,
       "assignees": [
         "Okkert"
       ]
