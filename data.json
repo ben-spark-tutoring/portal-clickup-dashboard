@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:59:28.135Z",
+  "generated_at": "2026-12-02T12:14:51.883Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -281,8 +281,8 @@
       "time_estimate_hours": 16.5,
       "has_subtasks": true,
       "progress_pct": 0,
-      "due_date": 1796184000000,
-      "date_updated": 1796117941487,
+      "due_date": 1796241600000,
+      "date_updated": 1796212615814,
       "assignees": [
         "Bea Shakjiri"
       ]
