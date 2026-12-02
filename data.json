@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:29:23.692Z",
+  "generated_at": "2026-12-02T08:44:40.703Z",
   "tasks": [
     {
       "id": "wdy2xh3yb0",
@@ -107,14 +107,14 @@
     {
       "id": "wdy2xh3ng7",
       "name": "Return refunded lesson credits to their original batches without resetting expiry",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 7,
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": 1795752000000,
-      "date_updated": 1796199330105,
+      "date_updated": 1796199336070,
       "assignees": [
         "Bea Shakjiri"
       ]
