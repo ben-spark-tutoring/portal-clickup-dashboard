@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:59:31.914Z",
+  "generated_at": "2026-12-02T11:14:53.728Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -320,14 +320,14 @@
     {
       "id": "wdy2xh2r5c",
       "name": "Cropped Display Issue",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Unassigned",
       "time_estimate_hours": 1,
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1796204701963,
+      "date_updated": 1796208944440,
       "assignees": [
         "Okkert"
       ]
