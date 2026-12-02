@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:14:53.728Z",
+  "generated_at": "2026-12-02T11:29:28.731Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -92,14 +92,14 @@
     {
       "id": "wdy2xh3qt0",
       "name": "Quarterly Assessments - V2",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 2,
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": 1795752000000,
-      "date_updated": 1796204343754,
+      "date_updated": 1796210123648,
       "assignees": [
         "Okkert"
       ]
@@ -1616,14 +1616,14 @@
     {
       "id": "86b9md4xb",
       "name": "CRON job for run update_tutor_groups",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Core",
       "time_estimate_hours": 2,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1782439200000,
-      "date_updated": 1796195488952,
+      "date_updated": 1796210039879,
       "assignees": [
         "Okkert"
       ]
