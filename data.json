@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:14:50.465Z",
+  "generated_at": "2026-12-02T07:29:25.012Z",
   "tasks": [
     {
       "id": "wdy2xh3yb0",
@@ -1344,14 +1344,14 @@
     {
       "id": "86b9vv3nt",
       "name": "Summer  Breaks",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 33.5,
       "has_subtasks": true,
-      "progress_pct": 61.904761904761905,
+      "progress_pct": 100,
       "due_date": 1796263200000,
-      "date_updated": 1796131285925,
+      "date_updated": 1796195473371,
       "assignees": [
         "Okkert"
       ]
@@ -1571,14 +1571,14 @@
     {
       "id": "86b9md4xb",
       "name": "CRON job for run update_tutor_groups",
-      "status": "in initial review",
+      "status": "in progress",
       "version": "v1",
       "project": "Core",
       "time_estimate_hours": 2,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1782439200000,
-      "date_updated": 1796112744992,
+      "date_updated": 1796195488952,
       "assignees": [
         "Okkert"
       ]
