@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-02T09:44:39.147Z",
+  "generated_at": "2026-12-02T09:59:37.580Z",
   "tasks": [
+    {
+      "id": "wdy2xh3ymv",
+      "name": "Lesson reflection page subtitle shows \"undefined · undefined\"",
+      "status": "in initial review",
+      "version": "v1",
+      "project": "Unassigned",
+      "time_estimate_hours": null,
+      "has_subtasks": false,
+      "progress_pct": 100,
+      "due_date": null,
+      "date_updated": 1796204705333,
+      "assignees": [
+        "Okkert"
+      ]
+    },
     {
       "id": "wdy2xh3yb0",
       "name": "Book a Session – Pick a Time",
@@ -84,7 +99,7 @@
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": 1795752000000,
-      "date_updated": 1796203682431,
+      "date_updated": 1796204343754,
       "assignees": [
         "Okkert"
       ]
@@ -197,6 +212,21 @@
       ]
     },
     {
+      "id": "wdy2xh37tm",
+      "name": "Make generated lesson plans interactive",
+      "status": "in initial review",
+      "version": "v1",
+      "project": "Unassigned",
+      "time_estimate_hours": null,
+      "has_subtasks": false,
+      "progress_pct": 100,
+      "due_date": null,
+      "date_updated": 1796204703471,
+      "assignees": [
+        "Bea Shakjiri"
+      ]
+    },
+    {
       "id": "wdy2xh31jm",
       "name": "Survey Feedback Filter",
       "status": "testing live",
@@ -283,6 +313,21 @@
       "progress_pct": 100,
       "due_date": 1793152800000,
       "date_updated": 1795769604423,
+      "assignees": [
+        "Okkert"
+      ]
+    },
+    {
+      "id": "wdy2xh2r5c",
+      "name": "Cropped Display Issue",
+      "status": "in initial review",
+      "version": "v1",
+      "project": "Unassigned",
+      "time_estimate_hours": 1,
+      "has_subtasks": true,
+      "progress_pct": 100,
+      "due_date": null,
+      "date_updated": 1796204701963,
       "assignees": [
         "Okkert"
       ]
