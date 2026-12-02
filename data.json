@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:44:45.805Z",
+  "generated_at": "2026-12-02T11:59:28.135Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -107,14 +107,14 @@
     {
       "id": "wdy2xh3qrg",
       "name": "Ensure Client can purchase recording and transcription as an add on service",
-      "status": "to do",
+      "status": "in progress",
       "version": "v1",
       "project": "Video Conference Update",
       "time_estimate_hours": 31.5,
       "has_subtasks": true,
       "progress_pct": 0,
-      "due_date": 1796184000000,
-      "date_updated": 1795597393005,
+      "due_date": 1796259600000,
+      "date_updated": 1796211350401,
       "assignees": [
         "Davut Bayık"
       ]
@@ -191,9 +191,9 @@
       "due_date": 1795492800000,
       "date_updated": 1795773121212,
       "assignees": [
-        "Davut Bayık",
         "Okkert",
-        "Bea Shakjiri"
+        "Bea Shakjiri",
+        "Davut Bayık"
       ]
     },
     {
@@ -784,14 +784,14 @@
     {
       "id": "wdy2xh07eh",
       "name": "Tutor Pay (Including Invoice Task)",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Finance",
       "time_estimate_hours": 15.333333333333334,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1796173200000,
-      "date_updated": 1796030741147,
+      "date_updated": 1796211324780,
       "assignees": [
         "Davut Bayık"
       ]
@@ -1097,8 +1097,8 @@
       "time_estimate_hours": 40,
       "has_subtasks": true,
       "progress_pct": 57.14285714285714,
-      "due_date": 1796184000000,
-      "date_updated": 1795681833699,
+      "due_date": 1796346000000,
+      "date_updated": 1796211342318,
       "assignees": [
         "Davut Bayık"
       ]
