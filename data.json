@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:59:29.451Z",
+  "generated_at": "2026-12-02T15:14:56.766Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -214,14 +214,14 @@
     {
       "id": "wdy2xh37tm",
       "name": "Make generated lesson plans interactive",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Unassigned",
       "time_estimate_hours": null,
       "has_subtasks": false,
       "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1796204703471,
+      "date_updated": 1796223070598,
       "assignees": [
         "Bea Shakjiri"
       ]
@@ -357,7 +357,7 @@
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1796220251762,
+      "date_updated": 1796223317139,
       "assignees": [
         "Bea Shakjiri"
       ]
@@ -1524,14 +1524,14 @@
     {
       "id": "86b9mdjcd",
       "name": "Change Subject Requests",
-      "status": "in initial review",
+      "status": "bugs",
       "version": "v1",
       "project": "Talent Updates",
       "time_estimate_hours": 10,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1795579200000,
-      "date_updated": 1795682431473,
+      "date_updated": 1796223637645,
       "assignees": [
         "Davut Bayık",
         "Bea Shakjiri"
