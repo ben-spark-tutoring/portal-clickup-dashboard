@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:14:56.145Z",
+  "generated_at": "2026-12-02T17:29:35.071Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -711,14 +711,14 @@
     {
       "id": "wdy2xh0qqw",
       "name": "New Student Intake / Review Queue",
-      "status": "ui ux fixes",
+      "status": "to do",
       "version": "v2",
       "project": "Student Enhancement",
       "time_estimate_hours": 3,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": null,
-      "date_updated": 1796227247803,
+      "date_updated": 1796231463980,
       "assignees": [
         "Okkert"
       ]
