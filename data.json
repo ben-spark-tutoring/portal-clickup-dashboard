@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:14:58.036Z",
+  "generated_at": "2026-12-02T09:29:29.295Z",
   "tasks": [
     {
       "id": "wdy2xh3yb0",
@@ -365,14 +365,14 @@
     {
       "id": "wdy2xh27ux",
       "name": "Sales Performance",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Core",
       "time_estimate_hours": null,
       "has_subtasks": false,
-      "progress_pct": 0,
+      "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1796201012683,
+      "date_updated": 1796202300626,
       "assignees": [
         "Okkert"
       ]
