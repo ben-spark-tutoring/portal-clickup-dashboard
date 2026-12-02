@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:59:25.767Z",
+  "generated_at": "2026-12-02T09:14:58.036Z",
   "tasks": [
     {
       "id": "wdy2xh3yb0",
@@ -122,14 +122,14 @@
     {
       "id": "wdy2xh3jz5",
       "name": "Preferred Durations",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": null,
       "has_subtasks": false,
       "progress_pct": 100,
       "due_date": 1795140000000,
-      "date_updated": 1795004664189,
+      "date_updated": 1796201296956,
       "assignees": [
         "Okkert"
       ]
