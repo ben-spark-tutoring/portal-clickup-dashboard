@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:14:52.584Z",
+  "generated_at": "2026-12-03T09:29:26.611Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -26,7 +26,7 @@
       "has_subtasks": false,
       "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1796210924512,
+      "date_updated": 1796289250423,
       "assignees": [
         "Okkert"
       ]
@@ -357,7 +357,7 @@
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1796223317139,
+      "date_updated": 1796289315324,
       "assignees": [
         "Bea Shakjiri"
       ]
@@ -1728,7 +1728,7 @@
       "has_subtasks": true,
       "progress_pct": 83.33333333333334,
       "due_date": 1778855400000,
-      "date_updated": 1796226750555,
+      "date_updated": 1796289304164,
       "assignees": [
         "Okkert"
       ]
