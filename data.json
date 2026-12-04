@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:59:27.671Z",
+  "generated_at": "2026-12-04T11:14:53.375Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -1524,14 +1524,14 @@
     {
       "id": "86b9mdjcd",
       "name": "Change Subject Requests",
-      "status": "bugs",
+      "status": "in progress",
       "version": "v1",
       "project": "Talent Updates",
       "time_estimate_hours": 10,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1795579200000,
-      "date_updated": 1796380302579,
+      "date_updated": 1796381609922,
       "assignees": [
         "Davut Bayık",
         "Bea Shakjiri"
