@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:44:40.728Z",
+  "generated_at": "2026-12-04T09:59:30.301Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -1439,7 +1439,7 @@
       "project": "Ops Updates",
       "time_estimate_hours": 25.25,
       "has_subtasks": true,
-      "progress_pct": 40,
+      "progress_pct": 73.33333333333333,
       "due_date": 1796781600000,
       "date_updated": 1796302912206,
       "assignees": [
