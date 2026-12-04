@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:14:53.094Z",
+  "generated_at": "2026-12-04T12:29:28.374Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -862,7 +862,7 @@
       "project": "Finance",
       "time_estimate_hours": 168,
       "has_subtasks": true,
-      "progress_pct": 0,
+      "progress_pct": 100,
       "due_date": null,
       "date_updated": 1795793531366,
       "assignees": [
