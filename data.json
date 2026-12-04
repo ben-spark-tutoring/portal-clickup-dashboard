@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:59:30.006Z",
+  "generated_at": "2026-12-04T12:14:53.094Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -191,9 +191,9 @@
       "due_date": 1795492800000,
       "date_updated": 1795773121212,
       "assignees": [
-        "Okkert",
+        "Davut Bayık",
         "Bea Shakjiri",
-        "Davut Bayık"
+        "Okkert"
       ]
     },
     {
@@ -789,7 +789,7 @@
       "project": "Finance",
       "time_estimate_hours": 15.333333333333334,
       "has_subtasks": true,
-      "progress_pct": 0,
+      "progress_pct": 66.66666666666666,
       "due_date": 1796173200000,
       "date_updated": 1796294925751,
       "assignees": [
@@ -877,10 +877,12 @@
       "project": "Ops Updates",
       "time_estimate_hours": 4,
       "has_subtasks": true,
-      "progress_pct": 0,
+      "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1789560543577,
-      "assignees": []
+      "date_updated": 1796385615502,
+      "assignees": [
+        "Okkert"
+      ]
     },
     {
       "id": "wdy2xgx4jv",
@@ -892,8 +894,10 @@
       "has_subtasks": false,
       "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1789647411709,
-      "assignees": []
+      "date_updated": 1796385562133,
+      "assignees": [
+        "Okkert"
+      ]
     },
     {
       "id": "wdy2xgw65h",
@@ -1081,7 +1085,7 @@
       "project": "Ops Updates",
       "time_estimate_hours": 22,
       "has_subtasks": true,
-      "progress_pct": 0,
+      "progress_pct": 100,
       "due_date": null,
       "date_updated": 1790591671430,
       "assignees": [
@@ -1214,11 +1218,11 @@
       "project": "Ops Updates",
       "time_estimate_hours": 7,
       "has_subtasks": true,
-      "progress_pct": 0,
+      "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1794483745848,
+      "date_updated": 1796385131791,
       "assignees": [
-        "Okkert"
+        "Davut Bayık"
       ]
     },
     {
@@ -1349,7 +1353,7 @@
       "project": "Ops & Finance",
       "time_estimate_hours": 9,
       "has_subtasks": true,
-      "progress_pct": 66.66666666666666,
+      "progress_pct": 100,
       "due_date": 1782784800000,
       "date_updated": 1794484066760,
       "assignees": [
@@ -1698,7 +1702,7 @@
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": 1783389600000,
-      "date_updated": 1789982291872,
+      "date_updated": 1796385240341,
       "assignees": [
         "Okkert"
       ]
