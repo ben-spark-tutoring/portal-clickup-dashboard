@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-07T09:59:26.810Z",
+  "generated_at": "2026-12-07T10:14:51.014Z",
   "tasks": [
+    {
+      "id": "wdy2xh44ax",
+      "name": "Session Error",
+      "status": "bugs",
+      "version": "v1",
+      "project": "Unassigned",
+      "time_estimate_hours": null,
+      "has_subtasks": false,
+      "progress_pct": 0,
+      "due_date": null,
+      "date_updated": 1796637042813,
+      "assignees": [
+        "Okkert",
+        "Davut Bayık"
+      ]
+    },
     {
       "id": "wdy2xh3ymv",
       "name": "Lesson reflection page subtitle shows \"undefined · undefined\"",
@@ -191,8 +207,8 @@
       "due_date": 1795492800000,
       "date_updated": 1795773121212,
       "assignees": [
-        "Davut Bayık",
         "Bea Shakjiri",
+        "Davut Bayık",
         "Okkert"
       ]
     },
@@ -1620,14 +1636,14 @@
     {
       "id": "86b9md4xb",
       "name": "CRON job for run update_tutor_groups",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Core",
       "time_estimate_hours": 2,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1782439200000,
-      "date_updated": 1796210039879,
+      "date_updated": 1796637052493,
       "assignees": [
         "Okkert"
       ]
@@ -1650,14 +1666,14 @@
     {
       "id": "86b9md24w",
       "name": "Email Updates Django",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Core",
       "time_estimate_hours": 0.5,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1795744800000,
-      "date_updated": 1796045559151,
+      "date_updated": 1796637206296,
       "assignees": [
         "Okkert"
       ]
@@ -1732,7 +1748,7 @@
       "has_subtasks": true,
       "progress_pct": 83.33333333333334,
       "due_date": 1778855400000,
-      "date_updated": 1796300456534,
+      "date_updated": 1796636876426,
       "assignees": [
         "Okkert"
       ]
