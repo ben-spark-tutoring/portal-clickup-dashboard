@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:29:29.315Z",
+  "generated_at": "2026-12-07T09:44:45.927Z",
   "tasks": [
     {
       "id": "wdy2xh3ymv",
@@ -53,8 +53,8 @@
       "time_estimate_hours": 15.5,
       "has_subtasks": true,
       "progress_pct": 0,
-      "due_date": 1796356800000,
-      "date_updated": 1796629766160,
+      "due_date": 1796616000000,
+      "date_updated": 1796635043132,
       "assignees": [
         "Bea Shakjiri"
       ]
@@ -113,8 +113,8 @@
       "time_estimate_hours": 31.5,
       "has_subtasks": true,
       "progress_pct": 0,
-      "due_date": 1796356800000,
-      "date_updated": 1796395271421,
+      "due_date": 1796605200000,
+      "date_updated": 1796635056692,
       "assignees": [
         "Davut Bayık"
       ]
@@ -1101,8 +1101,8 @@
       "time_estimate_hours": 40,
       "has_subtasks": true,
       "progress_pct": 57.14285714285714,
-      "due_date": 1796346000000,
-      "date_updated": 1796211342318,
+      "due_date": 1796778000000,
+      "date_updated": 1796635049761,
       "assignees": [
         "Davut Bayık"
       ]
@@ -1528,14 +1528,14 @@
     {
       "id": "86b9mdjcd",
       "name": "Change Subject Requests",
-      "status": "bugs",
+      "status": "testing live",
       "version": "v1",
       "project": "Talent Updates",
       "time_estimate_hours": 10,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1795579200000,
-      "date_updated": 1796629788511,
+      "date_updated": 1796635304798,
       "assignees": [
         "Davut Bayık",
         "Bea Shakjiri"
