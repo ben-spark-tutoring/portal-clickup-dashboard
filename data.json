@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:44:45.060Z",
+  "generated_at": "2026-12-07T10:59:28.704Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -123,14 +123,14 @@
     {
       "id": "wdy2xh3qrg",
       "name": "Ensure Client can purchase recording and transcription as an add on service",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Video Conference Update",
       "time_estimate_hours": 31.5,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1796605200000,
-      "date_updated": 1796635056692,
+      "date_updated": 1796639699998,
       "assignees": [
         "Davut Bayık"
       ]
