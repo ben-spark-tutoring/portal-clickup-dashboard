@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:59:29.744Z",
+  "generated_at": "2026-12-08T09:14:52.385Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -291,14 +291,14 @@
     {
       "id": "wdy2xh2v8t",
       "name": "Merge Sessions and Lesson",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 16.5,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1796356800000,
-      "date_updated": 1796719440493,
+      "date_updated": 1796719741664,
       "assignees": [
         "Bea Shakjiri"
       ]
