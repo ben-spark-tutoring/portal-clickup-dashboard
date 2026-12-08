@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:59:30.408Z",
+  "generated_at": "2026-12-08T13:14:54.523Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -11,7 +11,7 @@
       "has_subtasks": false,
       "progress_pct": 0,
       "due_date": null,
-      "date_updated": 1796717201979,
+      "date_updated": 1796734491505,
       "assignees": [
         "Okkert",
         "Davut Bayık"
