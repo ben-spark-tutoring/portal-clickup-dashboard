@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:59:28.686Z",
+  "generated_at": "2026-12-08T06:14:53.437Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -93,14 +93,14 @@
     {
       "id": "wdy2xh3qtp",
       "name": "Split Subject",
-      "status": "to do",
+      "status": "in progress",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 88,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1798516800000,
-      "date_updated": 1795597355843,
+      "date_updated": 1796708907050,
       "assignees": [
         "Bea Shakjiri"
       ]
