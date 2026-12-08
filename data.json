@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:44:43.905Z",
+  "generated_at": "2026-12-08T19:59:29.230Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -1364,14 +1364,14 @@
     {
       "id": "86b9vv3pw",
       "name": "Credit Control",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Ops & Finance",
       "time_estimate_hours": 9,
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": 1782784800000,
-      "date_updated": 1796758082587,
+      "date_updated": 1796758423858,
       "assignees": [
         "Okkert"
       ]
