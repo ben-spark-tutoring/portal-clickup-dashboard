@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:44:42.676Z",
+  "generated_at": "2026-12-08T07:59:29.453Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -63,14 +63,14 @@
     {
       "id": "wdy2xh3qwt",
       "name": "Accelerator Credit Update",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 15.5,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1796616000000,
-      "date_updated": 1796635043132,
+      "date_updated": 1796715551994,
       "assignees": [
         "Bea Shakjiri"
       ]
