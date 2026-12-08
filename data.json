@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:14:54.538Z",
+  "generated_at": "2026-12-08T12:29:29.921Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -918,14 +918,14 @@
     {
       "id": "wdy2xgw65h",
       "name": "Login Logic",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Core",
       "time_estimate_hours": 3,
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1794483745848,
+      "date_updated": 1796731573838,
       "assignees": [
         "Okkert"
       ]
