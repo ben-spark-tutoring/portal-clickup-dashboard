@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:14:51.729Z",
+  "generated_at": "2026-12-09T07:29:28.489Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -358,7 +358,7 @@
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1799200800000,
-      "date_updated": 1796629654180,
+      "date_updated": 1796799656653,
       "assignees": [
         "Okkert"
       ]
