@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:15:06.509Z",
+  "generated_at": "2026-12-09T13:29:31.097Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -356,9 +356,9 @@
       "project": "Ops Updates",
       "time_estimate_hours": 96,
       "has_subtasks": true,
-      "progress_pct": 0,
+      "progress_pct": 53.84615384615385,
       "due_date": 1799200800000,
-      "date_updated": 1796799656653,
+      "date_updated": 1796821541230,
       "assignees": [
         "Okkert"
       ]
