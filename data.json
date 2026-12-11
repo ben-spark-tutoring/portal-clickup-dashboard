@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T09:44:42.181Z",
+  "generated_at": "2026-12-11T09:59:31.078Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
       "name": "Session Error",
-      "status": "bugs",
+      "status": "in initial review",
       "version": "v1",
       "project": "Unassigned",
       "time_estimate_hours": null,
       "has_subtasks": false,
-      "progress_pct": 0,
+      "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1796734491505,
+      "date_updated": 1796981620915,
       "assignees": [
         "Okkert",
         "Davut Bayık"
@@ -85,7 +85,7 @@
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1797382800000,
-      "date_updated": 1796912105304,
+      "date_updated": 1796981636219,
       "assignees": [
         "Davut Bayık"
       ]
@@ -100,7 +100,7 @@
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1798516800000,
-      "date_updated": 1796893580925,
+      "date_updated": 1796981629638,
       "assignees": [
         "Bea Shakjiri"
       ]
@@ -313,7 +313,7 @@
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1798074000000,
-      "date_updated": 1796912116452,
+      "date_updated": 1796981634179,
       "assignees": [
         "Davut Bayık"
       ]
