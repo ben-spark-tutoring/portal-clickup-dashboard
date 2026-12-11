@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:15:01.597Z",
+  "generated_at": "2026-12-11T12:29:27.802Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -78,14 +78,14 @@
     {
       "id": "wdy2xh3qvt",
       "name": "Ticketing System",
-      "status": "to do",
+      "status": "in progress",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 32,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1797382800000,
-      "date_updated": 1796981636219,
+      "date_updated": 1796990509194,
       "assignees": [
         "Davut Bayık"
       ]
@@ -1111,14 +1111,14 @@
     {
       "id": "86ba2jrun",
       "name": "Meeting Service Intergration",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Video Conference Update",
       "time_estimate_hours": 40,
       "has_subtasks": true,
       "progress_pct": 57.14285714285714,
       "due_date": 1796950800000,
-      "date_updated": 1796975253670,
+      "date_updated": 1796990514293,
       "assignees": [
         "Davut Bayık"
       ]
