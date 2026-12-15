@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:44:42.235Z",
+  "generated_at": "2026-12-15T13:59:26.955Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -78,14 +78,14 @@
     {
       "id": "wdy2xh3qvt",
       "name": "Ticketing System",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 32,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1797382800000,
-      "date_updated": 1796990509194,
+      "date_updated": 1797342025315,
       "assignees": [
         "Davut Bayık"
       ]
@@ -306,14 +306,14 @@
     {
       "id": "wdy2xh2v8r",
       "name": "Notification System",
-      "status": "to do",
+      "status": "in progress",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 94,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1799985600000,
-      "date_updated": 1797161496371,
+      "date_updated": 1797342027954,
       "assignees": [
         "Davut Bayık"
       ]
