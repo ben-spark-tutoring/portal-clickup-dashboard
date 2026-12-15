@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:14:51.892Z",
+  "generated_at": "2026-12-15T09:29:30.830Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -351,14 +351,14 @@
     {
       "id": "wdy2xh2pfb",
       "name": "Tutor Dashboard",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 96,
       "has_subtasks": true,
-      "progress_pct": 92.3076923076923,
+      "progress_pct": 100,
       "due_date": 1799200800000,
-      "date_updated": 1797319634710,
+      "date_updated": 1797325968043,
       "assignees": [
         "Okkert"
       ]
