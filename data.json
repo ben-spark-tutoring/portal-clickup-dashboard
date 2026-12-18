@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:59:49.000Z",
+  "generated_at": "2026-12-18T13:14:57.269Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -78,14 +78,14 @@
     {
       "id": "wdy2xh3qvt",
       "name": "Ticketing System",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 32,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1797382800000,
-      "date_updated": 1797440175090,
+      "date_updated": 1797598719934,
       "assignees": [
         "Davut Bayık"
       ]
@@ -358,7 +358,7 @@
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": 1799200800000,
-      "date_updated": 1797438769843,
+      "date_updated": 1797598644500,
       "assignees": [
         "Okkert"
       ]
@@ -433,7 +433,7 @@
       "has_subtasks": false,
       "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1797457060643,
+      "date_updated": 1797598660102,
       "assignees": [
         "Okkert"
       ]
@@ -1229,14 +1229,14 @@
     {
       "id": "86b9vv8m8",
       "name": "Whereby Upgrade",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 7,
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1797425653393,
+      "date_updated": 1797598717466,
       "assignees": [
         "Davut Bayık"
       ]
