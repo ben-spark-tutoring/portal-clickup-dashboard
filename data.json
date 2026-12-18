@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:29:32.484Z",
+  "generated_at": "2026-12-18T00:44:46.517Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -207,8 +207,8 @@
       "due_date": 1795492800000,
       "date_updated": 1795773121212,
       "assignees": [
-        "Bea Shakjiri",
         "Davut Bayık",
+        "Bea Shakjiri",
         "Okkert"
       ]
     },
