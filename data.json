@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:59:31.414Z",
+  "generated_at": "2026-12-20T15:14:52.118Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -800,14 +800,14 @@
     {
       "id": "wdy2xh07eh",
       "name": "Tutor Pay (Including Invoice Task)",
-      "status": "in initial review",
+      "status": "testing live",
       "version": "v1",
       "project": "Finance",
       "time_estimate_hours": 15.333333333333334,
       "has_subtasks": true,
       "progress_pct": 66.66666666666666,
       "due_date": 1796173200000,
-      "date_updated": 1796634425077,
+      "date_updated": 1797778161762,
       "assignees": [
         "Davut Bayık"
       ]
