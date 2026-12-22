@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:44:45.549Z",
+  "generated_at": "2026-12-22T14:59:32.978Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -1119,7 +1119,7 @@
       "has_subtasks": true,
       "progress_pct": 57.14285714285714,
       "due_date": 1796950800000,
-      "date_updated": 1796990514293,
+      "date_updated": 1797950611364,
       "assignees": [
         "Davut Bayık"
       ]
