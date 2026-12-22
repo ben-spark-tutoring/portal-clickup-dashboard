@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:44:41.349Z",
+  "generated_at": "2026-12-22T12:16:54.524Z",
   "tasks": [
     {
       "id": "wdy2xh44ax",
@@ -93,14 +93,14 @@
     {
       "id": "wdy2xh3qtp",
       "name": "Split Subject",
-      "status": "in progress",
+      "status": "in initial review",
       "version": "v1",
       "project": "Ops Updates",
       "time_estimate_hours": 88,
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1798516800000,
-      "date_updated": 1796981629638,
+      "date_updated": 1797939654496,
       "assignees": [
         "Bea Shakjiri"
       ]
@@ -207,8 +207,8 @@
       "due_date": 1795492800000,
       "date_updated": 1795773121212,
       "assignees": [
-        "Davut Bayık",
         "Bea Shakjiri",
+        "Davut Bayık",
         "Okkert"
       ]
     },
@@ -822,7 +822,7 @@
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": 1793688300000,
-      "date_updated": 1797779731923,
+      "date_updated": 1797861871557,
       "assignees": [
         "Okkert"
       ]
@@ -880,9 +880,10 @@
       "has_subtasks": true,
       "progress_pct": 100,
       "due_date": null,
-      "date_updated": 1795793531366,
+      "date_updated": 1797850388767,
       "assignees": [
-        "Davut Bayık"
+        "Davut Bayık",
+        "Bea Shakjiri"
       ]
     },
     {
