@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:59:23.341Z",
+  "generated_at": "2026-12-31T15:14:52.447Z",
   "tasks": [
     {
       "id": "wdy2xh4zwx",
@@ -222,8 +222,8 @@
       "due_date": 1795492800000,
       "date_updated": 1795773121212,
       "assignees": [
-        "Okkert",
         "Davut Bayık",
+        "Okkert",
         "Bea Shakjiri"
       ]
     },
@@ -328,7 +328,7 @@
       "has_subtasks": true,
       "progress_pct": 0,
       "due_date": 1799985600000,
-      "date_updated": 1798724729496,
+      "date_updated": 1798728837623,
       "assignees": [
         "Davut Bayık"
       ]
